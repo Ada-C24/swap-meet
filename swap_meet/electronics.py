@@ -9,4 +9,5 @@ class Electronics(Item):
         return "Electronics"
 
     def __str__(self):
-        return f"An object of type Electronics with id {self.id}. This is a {self.type} device."
+        parent_str = super().__str__()
+        return f"{parent_str} This is a {self.type} device."

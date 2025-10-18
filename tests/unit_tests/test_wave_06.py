@@ -107,7 +107,7 @@ def test_swap_best_by_category():
         their_priority="Decor"
     )
 
-    assert result 
+    assert result is True
     assert len(tai.inventory) == 3
     assert len(jesse.inventory) == 3
     assert tai.inventory == [item_a, item_b, item_f]
@@ -137,7 +137,7 @@ def test_swap_best_by_category_reordered():
         their_priority="Decor"
     )
 
-    assert result
+    assert result is True
     assert len(tai.inventory) == 3
     assert len(jesse.inventory) == 3
     assert tai.inventory == [item_b, item_a, item_f]
@@ -219,7 +219,7 @@ def test_swap_best_by_category_no_match_is_false():
         their_priority="Clothing"
     )
 
-    assert not result
+    assert result is False
     assert len(tai.inventory) == 3
     assert len(jesse.inventory) == 3
     assert tai.inventory == [item_a, item_b, item_c]

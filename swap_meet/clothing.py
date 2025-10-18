@@ -10,6 +10,6 @@ class Clothing(Item):
         return "Clothing"
 
     def __str__(self):
-        return f"An object of type Clothing with id {self.id}. It is made from {self.fabric} fabric."
-    
-    
+        parent_str = super().__str__()
+        return f"{parent_str} It is made from {self.fabric} fabric."
+
